@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon -e mjs,njk,css,js -i public ./src/build.mjs",
+    "start": "node --watch-path src ./src/build.mjs",
     "download": "node ./src/download.js ./data.json",
     "download-local": "node --env-file .env ./src/download.js ./data.json",
     "build": "npm run download && node ./src/build.mjs"
@@ -15,7 +15,6 @@
     "sharp": "^0.35.5"
   },
   "devDependencies": {
-    "nodemon": "^3.1.4",
     "prettier-plugin-jinja-template": "^2.0.0"
   }
 }
